@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://creatorgrowthdesk.github.io/buy-tiktok-followers-with-crypto-2027/sitemap.xml
